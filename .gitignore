@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Project-specific secrets and runtime data
+config.yaml
+cookies.json
+.zhihu_crawler_profile/
+
+# Scraped output (large, user-specific)
+output/
+
+# Generated skill files (exclude all by default, except the bundled example)
+skills/**
+!skills/寒武纪的鳄鱼/
+!skills/寒武纪的鳄鱼/**
+skills/寒武纪的鳄鱼/references/research/item_extractions.json
+
+# Logs
+*.log
+
+# Distribution / packaging
+.Python
+develop-eggs/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
